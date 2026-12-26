@@ -132,4 +132,4 @@ The study uses a 5-min chronological 2024-2025 corpus. Weather is reconstructed 
 
 ## Repository status
 
-This repository is intended to remain private during peer review. Public release, archival DOI integration and licensing can be added after manuscript acceptance.
+This repository is intended to remain public.
